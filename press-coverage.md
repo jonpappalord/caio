@@ -27,6 +27,11 @@ description: Media coverage and public engagement from the CAIO project, organiz
   </a>
 
   <a class="coverage-topic-card coverage-topic-card--project" href="{{ '/press-coverage/caio-project.html' | relative_url }}">
+    <img
+      class="coverage-topic-logo"
+      src="{{ '/assets/img/logo_CAIO_animated.svg' | relative_url }}"
+      alt="CAIO — City–AI Coevolution"
+    >
     <span>
       <strong>CAIO project</strong>
       <small>News and institutional coverage about the project, its funding, and its activities.</small>
