@@ -15,15 +15,15 @@ description: Media coverage and public engagement from the CAIO project, organiz
       <strong>AI autophagy</strong>
       <small>Model collapse, synthetic data, and strategies for training more resilient generative AI.</small>
     </span>
-    <span class="coverage-topic-link">Explore coverage <span aria-hidden="true">→</span></span>
+    <span class="coverage-topic-link">Explore<span aria-hidden="true">→</span></span>
   </a>
 
   <a class="coverage-topic-card coverage-topic-card--navigation" href="{{ '/press-coverage/navigation-services.html' | relative_url }}">
     <span>
-      <strong>Navigation services</strong>
+      <strong>Impact of Navigation Services</strong>
       <small>How navigation algorithms reshape traffic, emissions, and the use of urban roads.</small>
     </span>
-    <span class="coverage-topic-link">Explore coverage <span aria-hidden="true">→</span></span>
+    <span class="coverage-topic-link">Explore<span aria-hidden="true">→</span></span>
   </a>
 
   <a class="coverage-topic-card coverage-topic-card--project" href="{{ '/press-coverage/caio-project.html' | relative_url }}">
@@ -33,9 +33,9 @@ description: Media coverage and public engagement from the CAIO project, organiz
       alt="CAIO — City–AI Coevolution"
     >
     <span>
-      <strong>CAIO project</strong>
+      <strong>The Project</strong>
       <small>News and institutional coverage about the project, its funding, and its activities.</small>
     </span>
-    <span class="coverage-topic-link">Explore coverage <span aria-hidden="true">→</span></span>
+    <span class="coverage-topic-link">Explore<span aria-hidden="true">→</span></span>
   </a>
 </div>
