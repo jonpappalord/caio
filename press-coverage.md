@@ -10,8 +10,7 @@ description: Media coverage and public engagement from the CAIO project, organiz
 </p>
 
 <div class="coverage-topics">
-  <a class="coverage-topic-card" href="{{ '/press-coverage/ai-autophagy.html' | relative_url }}">
-    <span class="coverage-topic-number">01</span>
+  <a class="coverage-topic-card coverage-topic-card--autophagy" href="{{ '/press-coverage/ai-autophagy.html' | relative_url }}">
     <span>
       <strong>AI autophagy</strong>
       <small>Model collapse, synthetic data, and strategies for training more resilient generative AI.</small>
@@ -19,8 +18,7 @@ description: Media coverage and public engagement from the CAIO project, organiz
     <span class="coverage-topic-link">Explore coverage <span aria-hidden="true">→</span></span>
   </a>
 
-  <a class="coverage-topic-card" href="{{ '/press-coverage/navigation-services.html' | relative_url }}">
-    <span class="coverage-topic-number">02</span>
+  <a class="coverage-topic-card coverage-topic-card--navigation" href="{{ '/press-coverage/navigation-services.html' | relative_url }}">
     <span>
       <strong>Navigation services</strong>
       <small>How navigation algorithms reshape traffic, emissions, and the use of urban roads.</small>
@@ -28,8 +26,7 @@ description: Media coverage and public engagement from the CAIO project, organiz
     <span class="coverage-topic-link">Explore coverage <span aria-hidden="true">→</span></span>
   </a>
 
-  <a class="coverage-topic-card" href="{{ '/press-coverage/caio-project.html' | relative_url }}">
-    <span class="coverage-topic-number">03</span>
+  <a class="coverage-topic-card coverage-topic-card--project" href="{{ '/press-coverage/caio-project.html' | relative_url }}">
     <span>
       <strong>CAIO project</strong>
       <small>News and institutional coverage about the project, its funding, and its activities.</small>
