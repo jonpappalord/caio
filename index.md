@@ -120,29 +120,22 @@ description: CAIO studies how cities and artificial intelligence shape one anoth
 </style>
 
 <section class="project-description">
-  <div class="main-question">
-    <span class="question-symbol" aria-hidden="true">?</span>
-    <h2>
+  <div class="research-questions">
+    <h2 class="research-question-primary">
       How do AI-driven recommendations reshape cities, and how do cities
       reshape the algorithms that influence them?
     </h2>
-  </div>
 
-  <div class="research-questions">
-    <div class="research-question">
-      <span>01</span>
-      <p>
+    <div class="research-question-grid">
+      <h3>
         When do systems optimized for individual convenience produce
         collective harms such as congestion, emissions, segregation,
         or inequality?
-      </p>
-    </div>
+      </h3>
 
-    <div class="research-question">
-      <span>02</span>
-      <p>
+      <h3>
         How can AI systems be designed to promote the public good instead?
-      </p>
+      </h3>
     </div>
   </div>
 
