@@ -189,11 +189,6 @@ description: CAIO studies how cities and artificial intelligence shape one anoth
       <p>Prof. Dino Pedreschi will have a talk entitled "Human, or human-like: Transparency for AI generated content" at Officine Garibaldi in Pisa. Prof. Pedreschi will share insights from his experience with the AI Office on developing implementation rules for the AI Act. He will provide an overview of the regulation and discuss its current status.</p>
     </li>
     <li class="news-item">
-      <time datetime="2026">2026</time>
-      <span class="news-category">Publication</span>
-      <p><a href="https://arxiv.org/abs/2610.41911" target="_blank" rel="noopener">Recommendation Feedback Loops Shape Urban Income Segregation and Venue Visitation</a> is published in <em>Arxiv</em>. It is the outcome of a collaboration with Fondazione Bruno Kessler (<a href="https://www.fbk.eu/en/">FBK</a>) of Trento and <a href="https://www.northeastern.edu/">Northeastern University</a> of Boston.</p>
-    </li>
-    <li class="news-item">
       <time datetime="2026-10-25">25 Oct 2026, 2pm</time>
       <span class="news-category">Event</span>
       <p>Luca Pappalardo is set to present CAIO's latest findings on gentrification at the <a href="https://www.italiadelleregioni.it/2026/" target="_blank">Festival delle Regioni e delle Province autonome</a> in Palazzo Strozzi Sacrati, Florence, with a talk entitled <i>Chi abita la città domani? I sintomi invisibili della gentrificazione.</i> See the event <a href="https://github.com/jonpappalord/caio/blob/main/assets/img/Programma-A5_v8_VILLAGGIO.pdf" target="_blank">brochure</a> (page 48).</p>
@@ -207,21 +202,6 @@ description: CAIO studies how cities and artificial intelligence shape one anoth
       <time datetime="2026-22-09">22 Sep 2026</time>
       <span class="news-category">Event</span>
       <p>Luca Pappalardo will attend the third edition of the <a href="https://europeanmobilitysymposium.github.io/" target="_blank" rel="noopener">European Mobility Symposium</a>, which will be held in Exeter, UK, from September 22nd to September 24th.</p>
-    </li>
-    <li class="news-item">
-      <time datetime="2026-09-03">3 Sep 2026</time>
-      <span class="news-category">Press</span>
-      <p><a href="https://www.corriere.it/cronache/26_settembre_03/i-gps-fanno-aumentare-inquinamento-ed-emissioni-di-co2-ecco-perche-tutti-sono-portati-a-scegliere-le-stesse-strade-dff569d3-13b9-42c5-aaf4-380bfa608xlk.shtml" target="_blank" rel="noopener">“I Gps fanno aumentare inquinamento ed emissioni di CO2. Ecco perché: tutti sono portati a scegliere le stesse strade”</a> — Marco Gasperetti discusses our research in <em>Corriere della Sera</em>.</p>
-    </li>
-    <li class="news-item">
-      <time datetime="2026-09-02">2 Sep 2026</time>
-      <span class="news-category">Press</span>
-      <p><a href="https://www.guerredirete.it/google-maps-peggiora-il-traffico/" target="_blank" rel="noopener">“Google Maps peggiora il traffico?”</a> — Marta Abbà discusses our research in <em>Guerre di Rete</em>.</p>
-    </li>
-    <li class="news-item">
-      <time datetime="2026">2026</time>
-      <span class="news-category">Publication</span>
-      <p><a href="https://doi.org/10.1038/s41467-026-75254-8" target="_blank" rel="noopener">The traffic concentration effects of urban navigation services</a> is published in <em>Nature Communications</em>.</p>
     </li>
     <li class="news-item">
       <time datetime="2026">2026</time>
