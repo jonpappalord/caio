@@ -186,7 +186,12 @@ description: CAIO studies how cities and artificial intelligence shape one anoth
     <li class="news-item">
       <time datetime="2026-10-05">5 Nov 2026, 11:30am</time>
       <span class="news-category">Event</span>
-      <p>Prof. Dino Pedreschi will have a talk entitled "Human, or human-like: Transparency for AI generated content" at Officine Garibaldi in Pisa. Prof. Pedreschi will share insights from his experience with the AI Office on developing implementation rules for the AI Act. He will provide an overview of the regulation and discuss its current status.</p>
+      <p>Prof. Dino Pedreschi will have a talk entitled "Human, or human-like: Transparency for AI generated content" at Officine Garibaldi in Pisa. Prof. Pedreschi will share insights from his experience with the AI Office on developing implementation rules for the AI Act. He will provide an overview of the regulation and discuss its current status.
+      <img src="/assets/img/dino_seminar_5_nov_26.jpg"
+            alt="Dino Pedreschi"
+            width="900" height="600" loading="lazy"
+     style="display: block; width: 100%; max-width: 420px; height: auto; margin-top: 1rem; border-radius: 4px;">
+      </p>
     </li>
     <li class="news-item">
       <time datetime="2026-10-25">25 Oct 2026, 2pm</time>
