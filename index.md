@@ -165,7 +165,7 @@ description: CAIO studies how cities and artificial intelligence shape one anoth
       <time datetime="2026-11-27">27 Nov 2026</time>
       <span class="news-category">Event</span>
       <p>
-        It was a pleasure welcoming Prof. <a href="https://scholar.google.it/citations?user=6AmOZ94AAAAJ&hl=it&oi=ao" target="_blank">Yoshihide Sekimoto</a> to KDD-Lab to establish a collaboration. Thanks so much for visiting, we really enjoyed the conversation.
+        It was a pleasure welcoming Prof. <a href="https://scholar.google.it/citations?user=6AmOZ94AAAAJ&hl=it&oi=ao" target="_blank">Yoshihide Sekimoto</a> from the University of Tokyo to establish a collaboration. Thanks so much for visiting, we really enjoyed the conversation.
         <img src="/assets/img/Yoshihide_Pisa.jpg"
             alt="Yoshihide Sekimoto in Pisa"
             width="900" height="600" loading="lazy"
