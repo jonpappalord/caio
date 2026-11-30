@@ -202,7 +202,7 @@ description: CAIO studies how cities and artificial intelligence shape one anoth
       <time datetime="2026-14-09">14 Sep 2026, 10am</time>
       <span class="news-category">Event</span>
       <p>Prof. <a href="https://scholar.google.it/citations?user=_CNYi6MAAAAJ&hl=it&oi=ao">Gourab Ghoshal</a> will have a CAIO seminar entitled "Information Transfer in Colocation Networks" at Officine Garibaldi.
-      <img src="/assets/img/gourab_seminar_14_set_26.jpeg"
+      <img src="/assets/img/gourab_seminar_14_set_26.jpg"
             alt="Gourab Ghoshal presenting his seminar"
             width="900" height="600" loading="lazy"
      style="display: block; width: 100%; max-width: 420px; height: auto; margin-top: 1rem; border-radius: 4px;">
