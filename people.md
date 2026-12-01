@@ -179,7 +179,7 @@ Google Scholar
        alt="Emanuele Ferragina">
   <div>
     <p class="eyebrow">Full Professor</p>
-    <h2>Kamil Smolak</h2>
+    <h2>Emanuele Ferragina</h2>
     <p class="role">Professor of Sociology, Sciences Po, Paris, France</p>
     <p>His fields of interest include the international political economy of the welfare state and the development of the human-AI coevolution framework. His involvement in CAIO concerns the ways in which human-AI coevolution might foster social and economic inequality.</p>
   <div class="profile-links">
