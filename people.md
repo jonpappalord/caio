@@ -185,7 +185,7 @@ Google Scholar
   <div class="profile-links">
   <a class="profile-link" href="mailto:emanuele.ferragina@sciencespo.fr" aria-label="Email Emanuele Ferragina">
 <svg class="profile-link-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm9 7.1L20.2 7H3.8l8.2 5.1Zm0 2.35L3 8.85V17h18V8.85l-9 5.6Z"/></svg>
-kamil.smolak@upwr.edu.pl
+emanuele.ferragina@sciencespo.fr
 </a>
   <a class="profile-link scholar-link" href="https://scholar.google.it/citations?user=BWU5hCAAAAAJ&hl=it&oi=ao" target="_blank" rel="noopener" aria-label="Emanuele Ferragina on Google Scholar">
 <svg
