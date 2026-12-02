@@ -33,7 +33,7 @@ description: Media coverage and public engagement from the CAIO project, organiz
       alt="CAIO — City–AI Coevolution"
     >
     <span>
-      <strong>The Project</strong>
+      <strong style="background-color:black;">The Project</strong>
       <small>News and institutional coverage about the project, its funding, and its activities.</small>
     </span>
     <span class="coverage-topic-link">Explore<span aria-hidden="true">→</span></span>
