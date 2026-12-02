@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 110" role="img" aria-labelledby="title">
+  <title id="title">TGR Leonardo</title>
+  <rect width="240" height="110" rx="8" fill="#125da6"/>
+  <rect x="16" y="20" width="70" height="46" fill="#fff"/><rect x="16" y="20" width="7" height="46" fill="#ef7a25"/>
+  <text x="29" y="53" fill="#15558f" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="800">TG</text><text x="66" y="53" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="800">R</text>
+  <text x="120" y="86" fill="#fff" font-family="Georgia,serif" font-size="29" font-style="italic" text-anchor="middle">Leonardo</text>
+</svg>

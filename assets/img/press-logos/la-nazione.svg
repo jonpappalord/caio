@@ -1,1 +1,5 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 90" role="img" aria-labelledby="title">
+  <title id="title">La Nazione</title>
+  <rect width="300" height="90" fill="#fff"/>
+  <text x="150" y="59" fill="#205aa7" font-family="Georgia,'Times New Roman',serif" font-size="41" font-weight="700" text-anchor="middle">LA NAZIONE</text>
+</svg>

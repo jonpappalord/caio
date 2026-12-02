@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 110" role="img" aria-labelledby="title">
+  <title id="title">ISTI-CNR</title>
+  <rect width="300" height="110" fill="#fff"/>
+  <g fill="none" stroke="#153f75" stroke-width="5"><circle cx="50" cy="55" r="31"/><path d="M34 70V45c0-15 24-19 31-6M41 76V51c0-13 18-17 27-9"/></g>
+  <text x="96" y="55" fill="#153f75" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="800">ISTI</text><path d="M96 65 Q139 86 180 65" fill="none" stroke="#ea7c25" stroke-width="6"/>
+  <text x="198" y="55" fill="#153f75" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700">CNR</text>
+  <text x="96" y="91" fill="#4a4a4a" font-family="Arial,Helvetica,sans-serif" font-size="12">Information Science and Technologies</text>
+</svg>

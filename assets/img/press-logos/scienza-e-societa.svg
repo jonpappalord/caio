@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 110" role="img" aria-labelledby="title">
+  <title id="title">Scienza e Società</title>
+  <rect width="240" height="110" rx="8" fill="#f2eee7"/>
+  <circle cx="48" cy="55" r="8" fill="#348b96"/><ellipse cx="48" cy="55" rx="31" ry="13" fill="none" stroke="#348b96" stroke-width="3"/><ellipse cx="48" cy="55" rx="13" ry="31" fill="none" stroke="#b45b47" stroke-width="3" transform="rotate(35 48 55)"/>
+  <text x="88" y="49" fill="#594a42" font-family="Georgia,serif" font-size="25" font-weight="700">Scienza</text><text x="88" y="76" fill="#348b96" font-family="Georgia,serif" font-size="23">e Società</text>
+</svg>
