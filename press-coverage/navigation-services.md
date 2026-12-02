@@ -12,6 +12,7 @@ description: Media coverage of CAIO research on navigation services, traffic, an
 </p>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/scienza-e-societa.svg' | relative_url }}" alt="Scienza e Società"></div>
   <p class="press-meta">
     <span>Podcast Interview</span>
     <span aria-hidden="true">·</span>
@@ -41,6 +42,7 @@ description: Media coverage of CAIO research on navigation services, traffic, an
 </article>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/la-repubblica.svg' | relative_url }}" alt="La Repubblica"></div>
   <p class="press-meta">
     <span>Newspaper article</span>
     <span aria-hidden="true">·</span>
@@ -68,6 +70,7 @@ description: Media coverage of CAIO research on navigation services, traffic, an
 </article>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/la-nazione.svg' | relative_url }}" alt="La Nazione"></div>
   <p class="press-meta">
     <span>Newspaper article</span>
     <span aria-hidden="true">·</span>
@@ -91,6 +94,7 @@ description: Media coverage of CAIO research on navigation services, traffic, an
 </article>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/corriere-della-sera.svg' | relative_url }}" alt="Corriere della Sera"></div>
   <p class="press-meta">
     <span>Newspaper article</span>
     <span aria-hidden="true">·</span>
@@ -118,6 +122,7 @@ description: Media coverage of CAIO research on navigation services, traffic, an
 </article>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/guerre-di-rete.svg' | relative_url }}" alt="Guerre di Rete"></div>
   <p class="press-meta">
     <span>Newspaper article</span>
     <span aria-hidden="true">·</span>

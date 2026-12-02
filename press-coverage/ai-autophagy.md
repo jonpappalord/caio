@@ -12,10 +12,11 @@ description: Media coverage of CAIO research on AI autophagy and model collapse.
 </p>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/sky-tg24.svg' | relative_url }}" alt="Sky TG24"></div>
   <p class="press-meta">
     <span>Newspaper article</span>
     <span aria-hidden="true">·</span>
-    <span>SkyTg24</span>
+    <span>Sky TG24</span>
   </p>
 
   <h2 class="press-title">
@@ -39,6 +40,7 @@ description: Media coverage of CAIO research on AI autophagy and model collapse.
 </article>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/radio-24.svg' | relative_url }}" alt="Radio 24"></div>
   <p class="press-meta">
     <span>Radio Interview</span>
     <span aria-hidden="true">·</span>
@@ -68,6 +70,7 @@ description: Media coverage of CAIO research on AI autophagy and model collapse.
 </article>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/tgr-leonardo.svg' | relative_url }}" alt="TGR Leonardo"></div>
   <p class="press-meta">
     <span>TV report</span>
     <span aria-hidden="true">·</span>
@@ -86,6 +89,7 @@ description: Media coverage of CAIO research on AI autophagy and model collapse.
 </article>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/corriere-della-sera.svg' | relative_url }}" alt="Corriere della Sera"></div>
   <p class="press-meta">
     <span>Newspaper article</span>
     <span aria-hidden="true">·</span>
@@ -113,6 +117,7 @@ description: Media coverage of CAIO research on AI autophagy and model collapse.
 </article>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/il-manifesto.svg' | relative_url }}" alt="Il Manifesto"></div>
   <p class="press-meta">
     <span>Newspaper article</span>
     <span aria-hidden="true">·</span>

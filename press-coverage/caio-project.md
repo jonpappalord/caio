@@ -12,6 +12,7 @@ description: Institutional and general media coverage of the CAIO project.
 </p>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/isti-cnr.svg' | relative_url }}" alt="ISTI-CNR"></div>
   <p class="press-meta">
     <span>Blog article</span>
     <span aria-hidden="true">·</span>
