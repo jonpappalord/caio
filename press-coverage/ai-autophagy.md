@@ -76,6 +76,12 @@ description: Media coverage of CAIO research on AI autophagy and model collapse.
 
   <h2 class="press-title">AI autophagy and model collapse</h2>
 
+  <p class="press-byline">
+    With an interview with Luca Pappalardo
+    <span aria-hidden="true">·</span>
+    <time datetime="2026-11-26">26 November 2026</time>
+  </p>
+
   {% include media-player.html type="video" src="/assets/video/tg_leonardo_autofagia_pappalardo.mp4" poster="/assets/img/tg_leonardo_autofagia_pappalardo.jpg" title="Watch the TGR Leonardo report on AI autophagy and model collapse" %}
 </article>
 
