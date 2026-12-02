@@ -13,6 +13,33 @@ description: Media coverage of CAIO research on AI autophagy and model collapse.
 
 <article class="press-item">
   <p class="press-meta">
+    <span>Newspaper article</span>
+    <span aria-hidden="true">·</span>
+    <span>SkyTg24</span>
+  </p>
+
+  <h2 class="press-title">
+    <a href="https://tg24.sky.it/tecnologia/2026/12/02/ai-addestramento-importanza-perplexity-studio"
+       target="_blank"
+       rel="noopener">
+      Se l’AI si nutre di sé rischia il collasso: la chiave è la sorpresa
+    </a>
+  </h2>
+
+  <p class="press-byline">
+    By Beatrice Subissi
+    <span aria-hidden="true">·</span>
+    <time datetime="2026-12-02">02 December 2026</time>
+  </p>
+
+  <p class="press-description">
+    Scientific article it refers to:
+    <br>Gambetta et al., <a href="https://dl.acm.org/doi/10.1145/3828663">Learning by Surprise: Adaptive Mitigation of Model Collapse in Large Language Models</a>, <em>ACM Transactions on Intelligent Systems and Technologies</em> (2026).
+  </p>
+</article>
+
+<article class="press-item">
+  <p class="press-meta">
     <span>Radio Interview</span>
     <span aria-hidden="true">·</span>
     <span>Radio 24 - Smart City</span>
