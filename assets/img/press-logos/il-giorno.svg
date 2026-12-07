@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 90" role="img" aria-labelledby="title">
+  <title id="title">Il Giorno</title>
+  <rect width="300" height="90" fill="#fff"/>
+  <text x="150" y="59" fill="#165ca7" font-family="Georgia,'Times New Roman',serif" font-size="42" font-weight="700" text-anchor="middle">IL GIORNO</text>
+  <line x1="42" y1="70" x2="258" y2="70" stroke="#e9b324" stroke-width="3"/>
+</svg>
