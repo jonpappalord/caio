@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 90" role="img" aria-labelledby="title">
+  <title id="title">Il Messaggero</title>
+  <rect width="300" height="90" fill="#fff"/>
+  <text x="150" y="58" fill="#173f73" font-family="Georgia,'Times New Roman',serif" font-size="38" font-weight="700" text-anchor="middle">Il Messaggero</text>
+  <line x1="32" y1="70" x2="268" y2="70" stroke="#b89b57" stroke-width="2"/>
+</svg>
