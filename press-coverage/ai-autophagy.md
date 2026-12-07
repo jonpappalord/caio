@@ -69,6 +69,12 @@ description: Media coverage of CAIO research on AI autophagy and model collapse.
     </a>
   </h2>
 
+  <p class="press-byline">
+    By Daniele Magrini
+    <span aria-hidden="true">·</span>
+    <time datetime="2026-11-21">21 November 2026</time>
+  </p>
+
   <p class="press-description">
     Scientific article it refers to:
     <br>
