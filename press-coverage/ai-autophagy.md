@@ -12,6 +12,75 @@ description: Media coverage of CAIO research on AI autophagy and model collapse.
 </p>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/il-messaggero.svg' | relative_url }}" alt="Il Messaggero"></div>
+  <p class="press-meta">
+    <span>Video</span>
+    <span aria-hidden="true">·</span>
+    <span>Il Messaggero</span>
+  </p>
+
+  <h2 class="press-title">
+    <a href="https://www.ilmessaggero.it/video/tecnologia/intelligenza_artificiale_autofagia_testi_sorprendenti-9888285.html"
+       target="_blank"
+       rel="noopener">
+      Intelligenza artificiale e autofagia: l’importanza dei testi sorprendenti
+    </a>
+  </h2>
+
+  <div class="press-media press-media--video press-media--jw">
+    <div class="jw_embed"
+         data-mediaid="4Gg6T8bT"
+         data-aspect_ratio="16:9"
+         style="position:relative;background:#000;aspect-ratio:16 / 9;max-height:700px;max-width:100%;margin:0 auto;">
+      <img src="https://utils.cedsdigital.it/img/placeholders/video.svg"
+           width="340"
+           height="180"
+           alt="Play the Il Messaggero video"
+           style="max-width:100%;height:auto;display:block;margin:auto;left:0;bottom:0;right:0;top:0;position:absolute;">
+      <script src="https://statics.cedscdn.it/utils/js/jwplayer.js?v2" async defer></script>
+    </div>
+  </div>
+
+  <p class="press-description">
+    Scientific article it refers to:
+    <br>Gambetta et al., <a href="https://dl.acm.org/doi/10.1145/3828663">Learning by Surprise: Adaptive Mitigation of Model Collapse in Large Language Models</a>, <em>ACM Transactions on Intelligent Systems and Technologies</em> (2026).
+  </p>
+</article>
+
+<article class="press-item">
+  <div class="press-logo">
+    <img
+      src="{{ '/assets/img/press-logos/the-dot-cultura.svg' | relative_url }}"
+      alt="The Dot Cultura"
+    >
+  </div>
+
+  <p class="press-meta">
+    <span>Newspaper article</span>
+    <span aria-hidden="true">·</span>
+    <span>The Dot Cultura</span>
+  </p>
+
+  <h2 class="press-title">
+    <a href="https://www.thedotcultura.it/autofagia-dellintelligenza-artificiale-quando-ripete-solo-contenuti-che-ha-gia-prodotto/"
+       target="_blank"
+       rel="noopener">
+      Autofagia dell’intelligenza artificiale: quando ripete solo contenuti che ha già prodotto
+    </a>
+  </h2>
+
+  <p class="press-description">
+    Scientific article it refers to:
+    <br>
+    Gambetta et al.,
+    <a href="https://dl.acm.org/doi/10.1145/3828663">
+      Learning by Surprise: Adaptive Mitigation of Model Collapse in Large Language Models
+    </a>,
+    <em>ACM Transactions on Intelligent Systems and Technologies</em> (2026).
+  </p>
+</article>
+
+<article class="press-item">
   <div class="press-logo"><img src="{{ '/assets/img/press-logos/sky-tg24.svg' | relative_url }}" alt="Sky TG24"></div>
   <p class="press-meta">
     <span>Newspaper article</span>
