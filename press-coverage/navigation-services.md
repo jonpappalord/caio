@@ -42,6 +42,34 @@ description: Media coverage of CAIO research on navigation services, traffic, an
 </article>
 
 <article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/il-giorno.svg' | relative_url }}" alt="Il Giorno"></div>
+  <p class="press-meta">
+    <span>Newspaper article</span>
+    <span aria-hidden="true">·</span>
+    <span>Il Giorno</span>
+  </p>
+
+  <h2 class="press-title">
+    <a href="https://www.ilgiorno.it/milano/cronaca/impatto-navigatori-traffico-citta-x9u2fkxt"
+       target="_blank"
+       rel="noopener">
+      L’impatto dei navigatori sul traffico in città: più auto (e più smog) sui viali e nelle periferie
+    </a>
+  </h2>
+
+  <p class="press-byline">
+    By Simona Ballatore
+    <span aria-hidden="true">·</span>
+    <time datetime="2026-09-20">20 September 2026</time>
+  </p>
+
+  <p class="press-description">
+    Scientific article it refers to:
+    <br>Cornacchia et al., <a href="https://www.nature.com/articles/s41467-026-75254-8">The traffic concentration effects of urban navigation services</a>, <em>Nature Communications</em> 17, 8548 (2026).
+  </p>
+</article>
+
+<article class="press-item">
   <div class="press-logo"><img src="{{ '/assets/img/press-logos/la-repubblica.svg' | relative_url }}" alt="La Repubblica"></div>
   <p class="press-meta">
     <span>Newspaper article</span>
@@ -86,6 +114,32 @@ description: Media coverage of CAIO research on navigation services, traffic, an
   </h2>
 
   <p class="press-byline"><time datetime="2026-09-10">10 September 2026</time></p>
+
+  <p class="press-description">
+    Scientific article it refers to:
+    <br>Cornacchia et al., <a href="https://www.nature.com/articles/s41467-026-75254-8">The traffic concentration effects of urban navigation services</a>, <em>Nature Communications</em> 17, 8548 (2026).
+  </p>
+</article>
+
+<article class="press-item">
+  <div class="press-logo"><img src="{{ '/assets/img/press-logos/sky-tg24.svg' | relative_url }}" alt="Sky TG24"></div>
+  <p class="press-meta">
+    <span>Newspaper article</span>
+    <span aria-hidden="true">·</span>
+    <span>Sky TG24</span>
+  </p>
+
+  <h2 class="press-title">
+    <a href="https://tg24.sky.it/ambiente/2026/09/09/navigatori-satellitari-traffico-benefici-ambientali"
+       target="_blank"
+       rel="noopener">
+      Navigatori satellitari fanno male all’ambiente: uno studio scientifico spiega il perché
+    </a>
+  </h2>
+
+  <p class="press-byline">
+    <time datetime="2026-09-09">9 September 2026</time>
+  </p>
 
   <p class="press-description">
     Scientific article it refers to:
