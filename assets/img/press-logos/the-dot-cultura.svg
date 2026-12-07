@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" role="img" aria-labelledby="title">
+  <title id="title">The Dot Cultura</title>
+  <rect width="280" height="100" fill="#fff"/>
+  <text x="24" y="60" fill="#222" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="800" letter-spacing="1">THE DOT</text>
+  <circle cx="239" cy="48" r="9" fill="#348b96"/>
+  <text x="26" y="83" fill="#348b96" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="5">CULTURA</text>
+</svg>
