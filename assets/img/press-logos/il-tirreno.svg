@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 90" role="img" aria-labelledby="title">
+  <title id="title">Il Tirreno</title>
+  <rect width="300" height="90" fill="#fff"/>
+  <text
+    x="150"
+    y="61"
+    fill="#111"
+    font-family="Georgia,'Times New Roman',serif"
+    font-size="45"
+    font-weight="700"
+    letter-spacing="-1.5"
+    text-anchor="middle"
+  >IL TIRRENO</text>
+</svg>
