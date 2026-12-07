@@ -48,6 +48,39 @@ description: Media coverage of CAIO research on AI autophagy and model collapse.
 </article>
 
 <article class="press-item">
+  <div class="press-logo">
+    <img
+      src="{{ '/assets/img/press-logos/the-dot-cultura.svg' | relative_url }}"
+      alt="The Dot Cultura"
+    >
+  </div>
+
+  <p class="press-meta">
+    <span>Newspaper article</span>
+    <span aria-hidden="true">·</span>
+    <span>The Dot Cultura</span>
+  </p>
+
+  <h2 class="press-title">
+    <a href="https://www.thedotcultura.it/autofagia-dellintelligenza-artificiale-quando-ripete-solo-contenuti-che-ha-gia-prodotto/"
+       target="_blank"
+       rel="noopener">
+      Autofagia dell’intelligenza artificiale: quando ripete solo contenuti che ha già prodotto
+    </a>
+  </h2>
+
+  <p class="press-description">
+    Scientific article it refers to:
+    <br>
+    Gambetta et al.,
+    <a href="https://dl.acm.org/doi/10.1145/3828663">
+      Learning by Surprise: Adaptive Mitigation of Model Collapse in Large Language Models
+    </a>,
+    <em>ACM Transactions on Intelligent Systems and Technologies</em> (2026).
+  </p>
+</article>
+
+<article class="press-item">
   <div class="press-logo"><img src="{{ '/assets/img/press-logos/sky-tg24.svg' | relative_url }}" alt="Sky TG24"></div>
   <p class="press-meta">
     <span>Newspaper article</span>
