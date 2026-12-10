@@ -82,8 +82,6 @@ description: Conferences, workshops, seminars, and public events organized with 
     </article>
     
   </div>
-
-  <p class="empty-state">No upcoming events have been announced yet.</p>
 </section>
 
 <section class="events-section" aria-labelledby="past-events">
@@ -118,6 +116,4 @@ description: Conferences, workshops, seminars, and public events organized with 
     </article>
     
   </div>
-
-  <p class="empty-state">Past events will be added here.</p>
 </section>
