@@ -18,10 +18,10 @@ description: Media coverage and public engagement from the CAIO project, organiz
     <span class="coverage-topic-link">Explore<span aria-hidden="true">→</span></span>
   </a>
 
-  <a class="coverage-topic-card coverage-topic-card--navigation" href="{{ '/press-coverage/navigation-services.html' | relative_url }}">
+  <a class="coverage-topic-card coverage-topic-card--recommenders" href="{{ '/press-coverage/recommender-systems.html' | relative_url }}">
     <span>
-      <strong>Impact of Navigation Services</strong>
-      <small>How navigation algorithms reshape traffic, emissions, and the use of urban roads.</small>
+      <strong>Impact of recommender systems</strong>
+      <small>How algorithmic recommendations reshape mobility, urban behaviour, and collective outcomes.</small>
     </span>
     <span class="coverage-topic-link">Explore<span aria-hidden="true">→</span></span>
   </a>
