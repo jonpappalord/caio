@@ -40,8 +40,6 @@ description: Conferences, workshops, seminars, and public events organized with 
           to the CAIO research programme.
         </p>
 
-        <p class="event-support">Organized with the support of CAIO.</p>
-
         <div class="event-links">
           <a href="REGISTRATION_URL" target="_blank" rel="noopener">Registration</a>
           <a href="PROGRAMME_URL" target="_blank" rel="noopener">Programme</a>
@@ -69,10 +67,8 @@ description: Conferences, workshops, seminars, and public events organized with 
         </h3>
 
         <p class="event-description">
-          We will organize the 2027 edition of NetMob, the primary conference on the use of mobile phone datasets to analyze social, urban, societal, and industrial problems.
+          CAIO will support the organisation of the 2027 edition of NetMob, the primary conference on the use of mobile phone datasets to analyse social, urban, societal, and industrial problems.
         </p>
-
-        <p class="event-support">Organized with the support of CAIO.</p>
 
         <div class="event-links">
           <a href="REGISTRATION_URL" target="_blank" rel="noopener">Registration: TBD</a>
@@ -108,10 +104,8 @@ description: Conferences, workshops, seminars, and public events organized with 
         </h3>
 
         <p class="event-description">
-          A two-day symposium for researchers, practitioners and policymakers working on sustainable transport and mobility.
+          CAIO has supported the organisation of the European Mobility Symposium, a two-day symposium for researchers, practitioners and policymakers working on sustainable transport and mobility.
         </p>
-
-        <p class="event-support">Organized with the support of CAIO.</p>
       </div>
     </article>
     
