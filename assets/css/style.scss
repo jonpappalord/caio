@@ -166,7 +166,10 @@ li+li { margin-top:.45rem; }
 .coverage-topics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; max-width:920px; }
 .coverage-topic-card { display:flex; flex-direction:column; justify-content:flex-end; gap:24px; aspect-ratio:1 / 1; min-width:0; padding:clamp(28px,4vw,48px); overflow:hidden; border:1px solid rgba(255,255,255,.18); border-radius:3px 44px 3px 3px; color:var(--white); background-color:#15333a; background-position:center; background-size:cover; box-shadow:var(--shadow); text-decoration:none; transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease; }
 .coverage-topic-card--autophagy { background-image:linear-gradient(180deg,rgba(10,30,39,.14) 15%,rgba(10,27,35,.92) 86%),url("../img/coverage-ai-autophagy.webp"); }
+.coverage-topic-card--recommenders,
 .coverage-topic-card--navigation { background-image:linear-gradient(180deg,rgba(10,30,39,.14) 15%,rgba(10,27,35,.92) 86%),url("../img/coverage-navigation-services.webp"); }
+.coverage-topic-card--location { background-image:linear-gradient(180deg,rgba(31,35,48,.12) 15%,rgba(28,31,43,.92) 86%),url("../img/coverage-navigation-services.webp"); background-position:65% center; }
+.coverage-subtopics { margin-top:.5rem; }
 .coverage-topic-card--project { color:var(--ink); background:var(--paper); border-color:var(--line); }
 .coverage-topic-logo { display:block; width:min(82%,420px); height:auto; margin:0 auto auto; }
 .coverage-topic-card--project strong { color:var(--brown); text-shadow:none; }
