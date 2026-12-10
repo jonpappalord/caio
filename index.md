@@ -162,6 +162,17 @@ description: CAIO studies how cities and artificial intelligence shape one anoth
 
   <ol class="news-list">
     <li class="news-item">
+      <time datetime="2026-12-03">03 Dec 2026</time>
+      <span class="news-category">Seminar</span>
+      <p>
+        Prof. <a href="https://scholar.google.it/citations?user=SMMok2IAAAAJ&hl=it&oi=ao" target="_blank">Alistair Knott</a> from Victoria University of Wellington, New Zealand, gave a seminar on the fundamental principles behind Large Language Models (LLMs).
+        <img src="/assets/img/Alistair_Knott_seminar_03_12_2026.jpg"
+            alt="Alistair Knott in Pisa"
+            width="900" height="600" loading="lazy"
+     style="display: block; width: 100%; max-width: 420px; height: auto; margin-top: 1rem; border-radius: 4px;">
+      </p>
+    </li>
+    <li class="news-item">
       <time datetime="2026-11-27">27 Nov 2026</time>
       <span class="news-category">Event</span>
       <p>
