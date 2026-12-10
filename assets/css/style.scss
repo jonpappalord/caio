@@ -59,6 +59,25 @@ li+li { margin-top:.45rem; }
 .news-item p a:hover { color:var(--teal-dark); text-decoration:underline; text-underline-offset:3px; }
 .news-links { display:flex; flex-wrap:wrap; gap:1.5rem; margin-top:1.5rem; }
 .news-links a { font-size:.88rem; font-weight:700; text-decoration:none; }
+.events-intro { max-width:760px; margin:-18px 0 3rem; color:var(--muted); font-size:1.12rem; line-height:1.7; }
+.events-section { max-width:920px; margin-top:3.5rem; }
+.events-section:first-of-type { margin-top:0; }
+.events-section h2 { margin:0 0 1.25rem; }
+.events-list { border-top:1px solid var(--line); }
+.event-card { display:grid; grid-template-columns:112px minmax(0,1fr); gap:2rem; padding:2rem 0; border-bottom:1px solid var(--line); }
+.event-date { display:flex; flex-direction:column; align-items:flex-start; color:var(--brown); font-variant-numeric:tabular-nums; }
+.event-day { font:700 2.8rem/1 Georgia,serif; }
+.event-month { margin-top:.4rem; color:var(--teal-dark); font-size:.76rem; font-weight:750; letter-spacing:.14em; text-transform:uppercase; }
+.event-year { margin-top:.2rem; color:var(--muted); font-size:.86rem; }
+.event-content { min-width:0; }
+.event-meta { display:flex; flex-wrap:wrap; gap:.45rem; margin:0 0 .55rem; color:var(--teal-dark); font-size:.72rem; font-weight:750; letter-spacing:.1em; text-transform:uppercase; }
+.event-title { margin:0 0 .75rem; color:var(--brown); font:700 clamp(1.45rem,2.5vw,1.9rem)/1.2 Georgia,serif; }
+.event-title a { color:inherit; text-decoration:none; }
+.event-title a:hover { color:var(--teal-dark); text-decoration:underline; text-underline-offset:4px; }
+.event-description { margin:0; color:var(--muted); line-height:1.65; }
+.event-support { margin:.9rem 0 0; color:var(--ink); font-size:.88rem; font-weight:700; }
+.event-links { display:flex; flex-wrap:wrap; gap:1.25rem; margin-top:1rem; }
+.event-links a { font-size:.88rem; font-weight:700; text-decoration:none; }
 .statement { margin:90px auto 0; max-width:900px; text-align:center; }
 .statement p { margin-inline:auto; color:var(--brown); font:600 clamp(1.7rem,3vw,2.7rem)/1.3 Georgia,serif; }
 
@@ -261,6 +280,8 @@ li+li { margin-top:.45rem; }
 @media(max-width:620px) {
   .coverage-topics { grid-template-columns:1fr; }
   .coverage-topic-card { aspect-ratio:auto; min-height:280px; }
+  .event-card { grid-template-columns:74px minmax(0,1fr); gap:1.2rem; }
+  .event-day { font-size:2.25rem; }
   .press-item { grid-template-columns:1fr; row-gap:.9rem; }
   .press-item > :not(.press-logo) { grid-column:1; }
   .press-logo { grid-column:1; grid-row:auto; width:118px; height:70px; }
